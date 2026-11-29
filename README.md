@@ -97,6 +97,8 @@ Repositorio de programación de DAW
 | [ArrayOperaciones](tema7/ArrayOperaciones.java) | Escribe un programa que lea 10 números por teclado, los almacene en un array y muestre la suma, resta, multiplicación y división de todos. |
 | [ArraySumaPares](tema7/ArraySumaPares.java) | Escribe un programa que rellene un array con los 100 primeros números pares y muestre su suma. |
 | [Array10media](tema7/Array10media.java) | Escribe un programa que lea 10 números por teclado, los almacene en un array y muestre la media. |
+| [Array10Ascendente](tema7/Array10Ascendente.java) | Escribe un programa que lea 10 números por teclado, los almacene en un array y los ordene de forma ascendente. |
+
 
 
 
