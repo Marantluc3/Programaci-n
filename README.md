@@ -98,6 +98,8 @@ Repositorio de programación de DAW
 | [ArraySumaPares](tema7/ArraySumaPares.java) | Escribe un programa que rellene un array con los 100 primeros números pares y muestre su suma. |
 | [Array10media](tema7/Array10media.java) | Escribe un programa que lea 10 números por teclado, los almacene en un array y muestre la media. |
 | [Array10Ascendente](tema7/Array10Ascendente.java) | Escribe un programa que lea 10 números por teclado, los almacene en un array y los ordene de forma ascendente. |
+| [Array5y5](tema7/Array5y5.java) | Escribe un programa que lea 10 números por teclado, 5 para un array y 5 para otro array distinto. Crea un tercer array donde se almacenen los dos array anteriores y muestras 10 números en pantalla mediante este último array. |
+| [ArrayMultiplicado](tema7/ArrayMultiplicado.java) | Escribe un programa que lea 5 números por teclado, los copie a otro array multiplicados por 2 y muestre el segundo array. |
 
 
 
