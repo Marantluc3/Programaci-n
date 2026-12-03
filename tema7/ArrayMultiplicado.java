@@ -22,5 +22,7 @@ public class ArrayMultiplicado {
         int[] array2 = multiplicarPorDos(array1);
         System.out.println("El array multiplicado por 2 es: ");
         mostrarArray(array2);
+
+        sc.close();
     }
 }
