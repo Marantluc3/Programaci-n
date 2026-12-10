@@ -106,13 +106,11 @@ Repositorio de programación de DAW
 | [CadenaAlReves](tema7/CadenaAlReves.java) | Programa Que lea una cadena y la muestre al revés. |
 | [ContarVocales](tema7/ContarVocales.java) | Programa que lea una cadena y diga cuantas vocales hay. |
 | [ContarMayusculas](tema7/ContarMayusculas.java) | Programa que lea una cadena y diga cuantas mayúsculas hay. |
-| [CifradoCesar](tema7/CifradoCesar.java) | El cifrado del cesar: Lea una cadena y la encripte sumando 3 al código ASCII de
-cada carácter. Mostrar por pantalla. Crea un método para encriptar y otro para desencriptar. |
+| [CifradoCesar](tema7/CifradoCesar.java) | El cifrado del cesar: Lea una cadena y la encripte sumando 3 al código ASCII de cada carácter. Mostrar por pantalla. Crea un método para encriptar y otro para desencriptar. |
 | [FrecVoc](tema7/FrecVoc.java) | Un vector de caracteres de 100 elementos está cargado con vocales de manera aleatoria. Contar e imprimir el número de veces que aparece cada vocal. Nota: se puede utilizar un vector de frecuencias de repetición para las 5 vocales. |
 | [SueldoEmpleados](tema7/SueldoEmpleados.java) | Un vector de 30 elementos contiene los nombres de 30 empleados y otro de similares características las horas trabajadas por cada uno de ellos. Si la hora se paga a 20 €., calcular e imprimir lo que cobrará cada uno de ellos. |
 | [SueldoMayMen](tema7/SueldoMayMen.java) | Si disponemos de los 2 vectores del ejercicio anterior, calcula y muestra por pantalla el empleado que más gana y el que menos gana. |
-| [StockTienda](tema7/StockTienda.java) | Que gestione los datos de stock de una tienda de comestibles, la información a
-recoger será: nombre del producto, precio, cantidad en stock. La tienda dispone de 10 productos distintos. El programa debe ser capaz de: (Puedes utilizar 3 arrays, para nombre, stock y precio). a. Dar de alta un producto nuevo. b. Buscar un producto por su nombre. c. Modificar el stock y precio de un producto dado. |
+| [StockTienda](tema7/StockTienda.java) | Que gestione los datos de stock de una tienda de comestibles, la información a recoger será: nombre del producto, precio, cantidad en stock. La tienda dispone de 10 productos distintos. El programa debe ser capaz de: (Puedes utilizar 3 arrays, para nombre, stock y precio). a. Dar de alta un producto nuevo. b. Buscar un producto por su nombre. c. Modificar el stock y precio de un producto dado. |
 | [GestNotas](tema7/GestNotas.java) | Que gestiona las notas de una clase de 20 alumnos de los cuales sabemos el nombre y la nota. El programa debe ser capaz de: a. Buscar un alumno.
 b. Modificar su nota. c. Realizar la media de todas las notas. d. Realizar la media de las notas menores de 5. e. Mostrar el alumno que mejores notas ha sacado. f. Mostrar el alumno que peores notas ha sacado. |
 
