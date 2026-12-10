@@ -1,26 +1,24 @@
-import java.util.Scanner;
-
 public class ContarVocales {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        char[] vocales = {'A', 'E', 'I', 'O', 'U'};
+        char[] vector = new char[100];
+        int[] freq = new int[5];
 
-        System.out.print("Introduce una cadena: ");
-        String cadena = sc.nextLine();
+        for (int i = 0; i < vector.length; i++) {
+            int posAleatoria = (int) (Math.random() * 5);
+            vector[i] = vocales[posAleatoria];
+        }
 
-        char[] vocales = {'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'};
-        int contadorVocales = 0;
-
-        for (int i = 0; i < cadena.length(); i++) {
-            char c = cadena.charAt(i);
-            for (int j = 0; j < 10; j++) {
-                if (c == vocales[j]) {
-                    contadorVocales++;
-                    break;
+        for (int i = 0; i < vector.length; i++) {
+            for (int j = 0; j < vocales.length; j++) {
+                if (vector[i] == vocales[j]) {
+                    freq[j]++;
                 }
             }
         }
 
-        System.out.println("El nº de vocales es: " + contadorVocales);
-        sc.close();
+        for (int j = 0; j < vocales.length; j++) {
+            System.out.println("Vocal " + vocales[j] + ": " + freq[j]);
+        }
     }
 }
