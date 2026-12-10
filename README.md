@@ -112,17 +112,9 @@ cada carácter. Mostrar por pantalla. Crea un método para encriptar y otro para
 | [SueldoEmpleados](tema7/SueldoEmpleados.java) | Un vector de 30 elementos contiene los nombres de 30 empleados y otro de similares características las horas trabajadas por cada uno de ellos. Si la hora se paga a 20 €., calcular e imprimir lo que cobrará cada uno de ellos. |
 | [SueldoMayMen](tema7/SueldoMayMen.java) | Si disponemos de los 2 vectores del ejercicio anterior, calcula y muestra por pantalla el empleado que más gana y el que menos gana. |
 | [StockTienda](tema7/StockTienda.java) | Que gestione los datos de stock de una tienda de comestibles, la información a
-recoger será: nombre del producto, precio, cantidad en stock. La tienda dispone de 10 productos distintos. El programa debe ser capaz de: (Puedes utilizar 3 arrays, para nombre, stock y precio).
-a. Dar de alta un producto nuevo.
-b. Buscar un producto por su nombre.
-c. Modificar el stock y precio de un producto dado. |
-| [GestNotas](tema7/GestNotas.java) | Que gestiona las notas de una clase de 20 alumnos de los cuales sabemos el nombre y la nota. El programa debe ser capaz de:
-a. Buscar un alumno.
-b. Modificar su nota.
-c. Realizar la media de todas las notas.
-d. Realizar la media de las notas menores de 5.
-e. Mostrar el alumno que mejores notas ha sacado.
-f. Mostrar el alumno que peores notas ha sacado. |
+recoger será: nombre del producto, precio, cantidad en stock. La tienda dispone de 10 productos distintos. El programa debe ser capaz de: (Puedes utilizar 3 arrays, para nombre, stock y precio). a. Dar de alta un producto nuevo. b. Buscar un producto por su nombre. c. Modificar el stock y precio de un producto dado. |
+| [GestNotas](tema7/GestNotas.java) | Que gestiona las notas de una clase de 20 alumnos de los cuales sabemos el nombre y la nota. El programa debe ser capaz de: a. Buscar un alumno.
+b. Modificar su nota. c. Realizar la media de todas las notas. d. Realizar la media de las notas menores de 5. e. Mostrar el alumno que mejores notas ha sacado. f. Mostrar el alumno que peores notas ha sacado. |
 
 
 
