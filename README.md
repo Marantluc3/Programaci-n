@@ -114,6 +114,13 @@ Repositorio de programación de DAW
 | [GestNotas](tema7/GestNotas.java) | Que gestiona las notas de una clase de 20 alumnos de los cuales sabemos el nombre y la nota. El programa debe ser capaz de: a. Buscar un alumno. b. Modificar su nota. c. Realizar la media de todas las notas. d. Realizar la media de las notas menores de 5. e. Mostrar el alumno que mejores notas ha sacado. f. Mostrar el alumno que peores notas ha sacado. |
 
 
+## TEMA 8
+
+| Ejercicio | Descripción |
+| --------- | ----------- |
+
+
+
 
 
 
